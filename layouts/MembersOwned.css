@@ -1,0 +1,57 @@
+.layouts {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 33% 33% 33%;
+  scroll-margin-top: 140px;
+}
+
+@media (max-width: 1500px) {
+  .layouts {
+    grid-template-columns: 50% 50% !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .layouts {
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto auto auto !important;
+  }
+}
+
+.layout {
+  margin: 10px;
+  padding: 10px;
+  border: 2px solid var(--Marron);
+  border-radius: 10px;
+  background-color: var(--LightGrey);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.layout_text {
+  color: black;
+}
+
+.layout_text > img {
+  width: 90%;
+}
+
+.layout_text {
+  font-size: var(--fontSizeSmall);
+}
+
+.layout_name {
+  width: 100%;
+  color: black !important;
+  font-size: var(--fontSizeMedium) !important;
+  text-decoration: underline !important;
+}
+
+.layout_name:hover {
+  cursor: pointer;
+}
+
+.layout_keypoint {
+  font-size: var(--fontSizeSmall);
+}
